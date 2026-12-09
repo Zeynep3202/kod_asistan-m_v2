@@ -2,6 +2,6 @@
 BAŞLA
 "Adınızı giriniz"
 "Soyadınızı giriniz"
-tam_ad ← ad " " + soyad
-"Merhaba" + tam_ad giriniz" → Yazdır
+EĞER ad ve soyad boş veya yanlışsa 3'e dön
+"Merhaba (ad soyad) hoşgeldiniz"yazdır
 BİTİR
